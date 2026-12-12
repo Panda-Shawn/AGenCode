@@ -1,0 +1,1 @@
+<robot name="free_sph"><link name="rotor"><visual><geometry><sphere radius="0.035410" /></geometry></visual><collision><geometry><sphere radius="0.035410" /></geometry></collision><inertial><mass value="0.05" /><inertia ixx="2.507736200e-05" iyy="2.507736200e-05" izz="2.507736200e-05" ixy="0" ixz="0" iyz="0" /></inertial></link></robot>

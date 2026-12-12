@@ -1,0 +1,142 @@
+{
+ "name": "p2_pyr_ho_21",
+ "setup": "${FIXTURE}/setup.json",
+ "source": "prim generator: {\"type\": \"pyr\", \"n\": 3, \"Rc\": 0.039102, \"h\": 0.077276}",
+ "split_path": "${IH_B}/runtime/iterative/20261127T162936Z_hora_palmdown_recenter_256_4096/grasp_split.json",
+ "success_version": "hora_world_axis_full_episode_band_v2",
+ "task_variant": "pb_free_shape_palmdown_axis_v1",
+ "target_axis": [
+  0,
+  0,
+  -1
+ ],
+ "sphere": false,
+ "tensor_pipeline": "gpu",
+ "measure_lateral_force": true,
+ "measure_tripod_contacts": false,
+ "measure_fingertip_gap": false,
+ "hand": "allegro",
+ "hand_urdf": "${IH_B}/runtime/hora/repo/assets/allegro/allegro_internal.urdf",
+ "radius": 0.01223,
+ "height": 0.077276,
+ "init_center": [
+  -0.0012080369688295728,
+  -0.016376327617436473,
+  0.653002601486206
+ ],
+ "init_q": [
+  -0.17896036803722382,
+  0.8907256126403809,
+  0.4482937157154083,
+  0.9159526824951172,
+  0.9886500239372253,
+  0.9772624969482422,
+  1.1276874542236328,
+  0.13407616317272186,
+  0.12617595493793488,
+  0.7897812128067017,
+  0.525818943977356,
+  0.7981879711151123,
+  0.2222045511007309,
+  0.8348537683486938,
+  0.601029098033905,
+  0.699180006980896
+ ],
+ "hand_dz": -0.016,
+ "radius_in": 0.01213,
+ "radius_mean": 0.024587471970866973,
+ "init_quat_wxyz": [
+  0.7604059656000309,
+  0.0,
+  0.0,
+  0.6494480483301837
+ ],
+ "prim": {
+  "type": "pyr",
+  "n": 3,
+  "Rc": 0.039102,
+  "h": 0.077276,
+  "name": "p2_pyr_ho_21"
+ },
+ "family": "pyr",
+ "pool": "ho",
+ "k": 21,
+ "yaw": 1.413716694115407,
+ "hull_v": [
+  [
+   0.039102,
+   0.0,
+   0.019319
+  ],
+  [
+   -0.01955099999999999,
+   0.03386332533877912,
+   0.019319
+  ],
+  [
+   -0.019551000000000016,
+   -0.03386332533877911,
+   0.019319
+  ],
+  [
+   0.0,
+   0.0,
+   -0.057956999999999995
+  ]
+ ],
+ "ik_err_mm": [
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "tips": [
+  {
+   "hz_mm": -11.85,
+   "hc_mm": -8.72,
+   "moved_mm": 20.0,
+   "nz": -0.245,
+   "r_xy_mm": 25.69,
+   "inr_c_mm": 12.46
+  },
+  {
+   "hz_mm": -13.14,
+   "hc_mm": -10.01,
+   "moved_mm": 16.0,
+   "nz": -0.245,
+   "r_xy_mm": 25.84,
+   "inr_c_mm": 12.13
+  },
+  {
+   "hz_mm": -13.09,
+   "hc_mm": -9.96,
+   "moved_mm": 18.0,
+   "nz": -0.245,
+   "r_xy_mm": 25.28,
+   "inr_c_mm": 12.14
+  },
+  {
+   "hz_mm": -12.9,
+   "hc_mm": -9.77,
+   "moved_mm": 22.0,
+   "nz": -0.245,
+   "r_xy_mm": 25.91,
+   "inr_c_mm": 12.19
+  }
+ ],
+ "home_yaw": 0.0,
+ "placement": {
+  "gap": 0.0004,
+  "press": 0.0044,
+  "press_nz": "0.1,0.25",
+  "zrule": "top",
+  "top_z": 0.672321601486206,
+  "cz_min": 0.646721601486206,
+  "press_mm": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

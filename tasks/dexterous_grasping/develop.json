@@ -1,0 +1,9 @@
+{
+ "readme": "/task/README.md",
+ "instance_type": "objects",
+ "artifacts": [
+  "policy.py"
+ ],
+ "hidden": [],
+ "note": "Mount the prepared training scene root with --train-root; held-out scenes are never mounted."
+}

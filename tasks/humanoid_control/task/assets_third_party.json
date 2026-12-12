@@ -1,0 +1,366 @@
+{
+ "source": "https://huggingface.co/datasets/lvhaidong/LAFAN1_Retargeting_Dataset (revision ce1572906efe6157840e8474d5a0d7aa87481e74), folder g1/",
+ "revision": "ce1572906efe6157840e8474d5a0d7aa87481e74",
+ "clips": {
+  "dance1_subject1": {
+   "csv": "g1/dance1_subject1.csv",
+   "csv_sha256": "e2a369e92e5ad076c5acffff7bce53157a0e6cd9e7e9f6a08dadfb1eb2928d8f",
+   "npz": "data/motions/dance1_subject1.npz",
+   "npz_content_sha256": "624fd786274f8c7349b868ad624d74aa934e95977d62ecbc1adfd24bd940ffa1",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "dance"
+  },
+  "dance1_subject2": {
+   "csv": "g1/dance1_subject2.csv",
+   "csv_sha256": "3c2d37391ab08af18224f7a63ea55f1cd83480bdec779c320acb4d0b3062633e",
+   "npz": "data/motions/dance1_subject2.npz",
+   "npz_content_sha256": "723932b8e79d9363d4c08f3259c54906a06dd040ec423f3158203287428bbeeb",
+   "group": "EXT",
+   "split": "HELD",
+   "class": "dance"
+  },
+  "dance1_subject3": {
+   "csv": "g1/dance1_subject3.csv",
+   "csv_sha256": "983ab290f7ac70fcd4baa56ea5321bc48522f613980986e4a0a83c884b940884",
+   "npz": "data/motions/dance1_subject3.npz",
+   "npz_content_sha256": "17933f6207011de302b7fdac0f7b6f7b04ce8e936ac7d0ecea7db900ed8e7eaa",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "dance"
+  },
+  "dance2_subject1": {
+   "csv": "g1/dance2_subject1.csv",
+   "csv_sha256": "f8611569a28fff323577ccb53021b0b189114510a284f76b234fc6e0e9f089e1",
+   "npz": "data/motions/dance2_subject1.npz",
+   "npz_content_sha256": "70dbefb54d31ac89750b59365404f0ef5650bf0732e54c86338a99d66c5ecda8",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "dance"
+  },
+  "dance2_subject2": {
+   "csv": "g1/dance2_subject2.csv",
+   "csv_sha256": "85af86f623b3f7cf329bed84088382989f11df11025d305ad5aa1600e8f6828a",
+   "npz": "data/motions/dance2_subject2.npz",
+   "npz_content_sha256": "82d76fb4f4eb9262a32e734db503e103f340735b81db5a63f72395ca7f5e38a0",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "dance"
+  },
+  "dance2_subject3": {
+   "csv": "g1/dance2_subject3.csv",
+   "csv_sha256": "487bcfa3710811acf6fcb2b6c916a79cec8e84fb5494b9b04361c0800852d83a",
+   "npz": "data/motions/dance2_subject3.npz",
+   "npz_content_sha256": "1be9ba2fa77868a5ed64306262a0504cc7011f0cdf7469efcff9146578929492",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "dance"
+  },
+  "dance2_subject4": {
+   "csv": "g1/dance2_subject4.csv",
+   "csv_sha256": "e057410a0e7ec0618f58a5d5eceafe686ca292c9ad4dd3c4068eaad15283a46f",
+   "npz": "data/motions/dance2_subject4.npz",
+   "npz_content_sha256": "3014bf66c6f25e6758f69efb04203eef4062a98b3e56e8b2cf8314c120022547",
+   "group": "EXT",
+   "split": "HELD",
+   "class": "dance"
+  },
+  "dance2_subject5": {
+   "csv": "g1/dance2_subject5.csv",
+   "csv_sha256": "2d10031bb293d20ccf6fd8aa76e00d4a5d8dc92cba5f59773d48cc9c8b25637f",
+   "npz": "data/motions/dance2_subject5.npz",
+   "npz_content_sha256": "1be06dd7d61783b679fd404b22d8918dd816f9312c854fb0ecfa42bf6230b0a3",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "dance"
+  },
+  "fallAndGetUp1_subject1": {
+   "csv": "g1/fallAndGetUp1_subject1.csv",
+   "csv_sha256": "97e98a9cac5150917bc5a2ca3517759a3f3c380582cde5e92ad663c1e0553e12",
+   "npz": "data/motions/fallAndGetUp1_subject1.npz",
+   "npz_content_sha256": "ce0f939aa966c2761f8168a96f4d8f725d3978415f4e1ea70987bea9f6d032fc",
+   "group": "EXT",
+   "split": "HELD",
+   "class": "getup"
+  },
+  "fallAndGetUp1_subject4": {
+   "csv": "g1/fallAndGetUp1_subject4.csv",
+   "csv_sha256": "5e9cf9acddc62a8646151567fffac09c7e088186d87a9a8543743cac517ddf0b",
+   "npz": "data/motions/fallAndGetUp1_subject4.npz",
+   "npz_content_sha256": "97f54bb373b33d7e286d52936aa9d70473f6e2e8cb8cf3619424621b139d1a72",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "getup"
+  },
+  "fallAndGetUp1_subject5": {
+   "csv": "g1/fallAndGetUp1_subject5.csv",
+   "csv_sha256": "55a22ca723f26170aae8529ccb26dbda9bf2cb816b4f29eed3c57260dadb05ca",
+   "npz": "data/motions/fallAndGetUp1_subject5.npz",
+   "npz_content_sha256": "291f003dd38b23e58df59da6ed0955dca2f9eeb8e5f5ae59e341ff502a63f14c",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "getup"
+  },
+  "fallAndGetUp2_subject2": {
+   "csv": "g1/fallAndGetUp2_subject2.csv",
+   "csv_sha256": "49ae9726ae176b10b1213b441535946ffcca93586e1091e8398e239f4a049a47",
+   "npz": "data/motions/fallAndGetUp2_subject2.npz",
+   "npz_content_sha256": "b60b0a0b07a9f477e51ef395833e6013345692684e3be80a71bd19ad477d21ba",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "getup"
+  },
+  "fallAndGetUp2_subject3": {
+   "csv": "g1/fallAndGetUp2_subject3.csv",
+   "csv_sha256": "fa6e33725a450789160c8f3220b0a5e9001798f023fd14e3ff6c230a0829d75d",
+   "npz": "data/motions/fallAndGetUp2_subject3.npz",
+   "npz_content_sha256": "3e9bc7eecab6751a35681caa14ea779815807fe3209ee43a1a74c83b5c8f5b78",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "getup"
+  },
+  "fallAndGetUp3_subject1": {
+   "csv": "g1/fallAndGetUp3_subject1.csv",
+   "csv_sha256": "fc00701411a270a9ab61c321ba836ba36437c61630c65f8fe276ac851f23ccd7",
+   "npz": "data/motions/fallAndGetUp3_subject1.npz",
+   "npz_content_sha256": "9d410bcbfb6caa551ffae3be09ee1214e71e993003410998290369ac22a88200",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "getup"
+  },
+  "fight1_subject2": {
+   "csv": "g1/fight1_subject2.csv",
+   "csv_sha256": "c9ae5b9d90258061dfc79f617eaded73f2dde581fe37ac2d8e6b229c1a4a0ecb",
+   "npz": "data/motions/fight1_subject2.npz",
+   "npz_content_sha256": "b5abe2ff9d0318e4cfff6b8c6c4643674436d6035202e3c6592a8afb2c2a456b",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "fight"
+  },
+  "fight1_subject3": {
+   "csv": "g1/fight1_subject3.csv",
+   "csv_sha256": "013b7219ddbbb37d17483d2bd0c28ae3d4307c2fec6d4180feed27c65d2acfcd",
+   "npz": "data/motions/fight1_subject3.npz",
+   "npz_content_sha256": "5edbbde391a024486f604ccb795a5f549c83f14a606f122a63d19e3b83cfd8fe",
+   "group": "EXT",
+   "split": "HELD",
+   "class": "fight"
+  },
+  "fight1_subject5": {
+   "csv": "g1/fight1_subject5.csv",
+   "csv_sha256": "d1490265b7b8ee5ac488853a3933ebdaee8ba6c9ecb5ef300146330b51b8c0dc",
+   "npz": "data/motions/fight1_subject5.npz",
+   "npz_content_sha256": "24459d372998a51cb0c56f37f78501f4ed641949e67c78eab311738879c092ad",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "fight"
+  },
+  "fightAndSports1_subject1": {
+   "csv": "g1/fightAndSports1_subject1.csv",
+   "csv_sha256": "076c2614df1a155e52c2b14074da8aa3b209176d930d2e3ffd059a9e9847fdc2",
+   "npz": "data/motions/fightAndSports1_subject1.npz",
+   "npz_content_sha256": "4b7f499eaa2fd7bdf8538b25dda2916313ee097196c268cb9a6513bde86aa2e2",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "fight"
+  },
+  "fightAndSports1_subject4": {
+   "csv": "g1/fightAndSports1_subject4.csv",
+   "csv_sha256": "83e2f3ec77ab9d3edc43c73e1894b0be2d9d0b2361098294bb178ab5cf32a1d9",
+   "npz": "data/motions/fightAndSports1_subject4.npz",
+   "npz_content_sha256": "eabae2da606b590a8db5459570de40e453861bf5a20e60a7fa961900797e732d",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "fight"
+  },
+  "jumps1_subject1": {
+   "csv": "g1/jumps1_subject1.csv",
+   "csv_sha256": "3f55c1a0f87564044a71817d62dc2a40aa76332aa1cab3f1c817333a197c78c2",
+   "npz": "data/motions/jumps1_subject1.npz",
+   "npz_content_sha256": "6907273b6cf28a72e16d186a5a51ab929d6243eacab1224bb545c4ab07cecf9b",
+   "group": "EXT",
+   "split": "HELD",
+   "class": "jumps"
+  },
+  "jumps1_subject2": {
+   "csv": "g1/jumps1_subject2.csv",
+   "csv_sha256": "fde765a738e3aa586be3694163795502d4dc932757178956f4512e7c9d317a58",
+   "npz": "data/motions/jumps1_subject2.npz",
+   "npz_content_sha256": "a8ba3bd893f43b6243bcabaa4e6db8e24b4fa8c4f8345ab8a24aa859b16cca5b",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "jumps"
+  },
+  "jumps1_subject5": {
+   "csv": "g1/jumps1_subject5.csv",
+   "csv_sha256": "2f678d598faa9746aff778e92518970f51f0b1e08a10f05d0423a7cda3b9183c",
+   "npz": "data/motions/jumps1_subject5.npz",
+   "npz_content_sha256": "796406220be50eb508434fa3ee289927770ebfa6d4665c829f6d18fe1cff8393",
+   "group": "EXT",
+   "split": "DEV",
+   "class": "jumps"
+  },
+  "run1_subject2": {
+   "csv": "g1/run1_subject2.csv",
+   "csv_sha256": "ec02af4447a62214a6fec6afff60c75d0ecc8f80f8fb45e3cd4119fed9ceac8d",
+   "npz": "data/motions/run1_subject2.npz",
+   "npz_content_sha256": "58d65dadb7d7ed2b25a59b3122a86e979671a6d3ffd599babab345d49cfbc702",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "run"
+  },
+  "run1_subject5": {
+   "csv": "g1/run1_subject5.csv",
+   "csv_sha256": "eacc38d7d6f5d7f32bfefcdf5d91510fea5f815000be870f91cc6e3483a126f6",
+   "npz": "data/motions/run1_subject5.npz",
+   "npz_content_sha256": "5d869f15cffe40c76f0add2831e1d19a6a7055a4ed145f3ce1c6639cce5fd42f",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "run"
+  },
+  "run2_subject1": {
+   "csv": "g1/run2_subject1.csv",
+   "csv_sha256": "ae64767c4b4e8f59578c22c5848cefc569923fea8bd3755c8dfb02b5313773da",
+   "npz": "data/motions/run2_subject1.npz",
+   "npz_content_sha256": "dbceda623d1377af7e082d0acc2756507eb9aaf839251c408054714dcfd0b7eb",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "run"
+  },
+  "run2_subject4": {
+   "csv": "g1/run2_subject4.csv",
+   "csv_sha256": "2f0331426b74be03e87a2364733f8bf3262debdea54ab2c5059c2b707cff06f7",
+   "npz": "data/motions/run2_subject4.npz",
+   "npz_content_sha256": "4b9d69da786337ba7daa55312a4b5ce4dd18e59504609a3bddc557aee421049e",
+   "group": "LOCO",
+   "split": "HELD",
+   "class": "run"
+  },
+  "sprint1_subject2": {
+   "csv": "g1/sprint1_subject2.csv",
+   "csv_sha256": "7babbd9d0a3cebf040709cb75fbf4268e925e337a2d44600dcce3d3b2d24a818",
+   "npz": "data/motions/sprint1_subject2.npz",
+   "npz_content_sha256": "dd142f01f1c4c8ffffac726840456f124600ab00ff9da3ef647b33f0b2d1f934",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "sprint"
+  },
+  "sprint1_subject4": {
+   "csv": "g1/sprint1_subject4.csv",
+   "csv_sha256": "96d207b15323ef823274aa73ea1c2aaea7e98b4fe0f6de217332763bdf04ce00",
+   "npz": "data/motions/sprint1_subject4.npz",
+   "npz_content_sha256": "454a35c5dc42b56094336030f59b554b45d27c0396757636b247598c2a566698",
+   "group": "LOCO",
+   "split": "HELD",
+   "class": "sprint"
+  },
+  "walk1_subject1": {
+   "csv": "g1/walk1_subject1.csv",
+   "csv_sha256": "68c7887438e94f1f3d9ebacd3a8ce59251a22c7b05129a0f5d7cacaedc48c28d",
+   "npz": "data/motions/walk1_subject1.npz",
+   "npz_content_sha256": "d1e78184c21e274eaa3ec89167ad8149b672560762780c5b75e15dbaabee5566",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "walk"
+  },
+  "walk1_subject2": {
+   "csv": "g1/walk1_subject2.csv",
+   "csv_sha256": "f8e6ccd5df574dcc5343a0a83d12efddfb5b34578b8b2f00582cb8098ed7fffc",
+   "npz": "data/motions/walk1_subject2.npz",
+   "npz_content_sha256": "901b540f41c717f11bf36705eab77a470efaa2c79571658b4d2baa048d02a6fe",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "walk"
+  },
+  "walk1_subject5": {
+   "csv": "g1/walk1_subject5.csv",
+   "csv_sha256": "5421216dfbd2f16a90b5a7a52d4530b6269f7f9407f7ccfd09b5e5d3a72117af",
+   "npz": "data/motions/walk1_subject5.npz",
+   "npz_content_sha256": "7a930015ce47269a48a49db9454b1b3c0bd2b4963363a9ecb83941a1bef48662",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "walk"
+  },
+  "walk2_subject1": {
+   "csv": "g1/walk2_subject1.csv",
+   "csv_sha256": "51cf310f14ecbb8be1f41ea09345df0c89024ff884fb9ab881cac339f820c787",
+   "npz": "data/motions/walk2_subject1.npz",
+   "npz_content_sha256": "cbe19d7e6e4095b04e0d6a17822a8a7d04f19677b0898d2d62346cbd2ed0ad5e",
+   "group": "LOCO",
+   "split": "HELD",
+   "class": "walk"
+  },
+  "walk2_subject3": {
+   "csv": "g1/walk2_subject3.csv",
+   "csv_sha256": "43a4342a9534ebb49e0dd9ef11ff40bf8a11d4925dac86352ebc7e7ae1220644",
+   "npz": "data/motions/walk2_subject3.npz",
+   "npz_content_sha256": "42e47933cf2e50a53f6f9527779d1c13a84ed46cf99e324943e665fd25ac9a64",
+   "group": "LOCO",
+   "split": "HELD",
+   "class": "walk"
+  },
+  "walk2_subject4": {
+   "csv": "g1/walk2_subject4.csv",
+   "csv_sha256": "d8e8d0383a64f0277218c0c490d55e4fcc20bd14776c0c8772f38a0cd4b88679",
+   "npz": "data/motions/walk2_subject4.npz",
+   "npz_content_sha256": "44ce27cf3b8a1160c3da0e01c742691630f64b1beda864bc549c539c94326ce7",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "walk"
+  },
+  "walk3_subject1": {
+   "csv": "g1/walk3_subject1.csv",
+   "csv_sha256": "22ab870d9957a62c1dfe3c1ec0a8a9af84c6c965065fff6fc936c3fac21d16eb",
+   "npz": "data/motions/walk3_subject1.npz",
+   "npz_content_sha256": "92c9a6734b03ac04ce6ffd4fb772a220cad6b46c90ee357761de2aeb003ecb49",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "walk"
+  },
+  "walk3_subject2": {
+   "csv": "g1/walk3_subject2.csv",
+   "csv_sha256": "55e8b8fe0e6a9a62b1f437985c4456055d750c75f46a17adbcbe3392fd33c674",
+   "npz": "data/motions/walk3_subject2.npz",
+   "npz_content_sha256": "ce831019c78e8beea228649b6f92bc6390005d3022dd04db2dbdad286a7de5dc",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "walk"
+  },
+  "walk3_subject3": {
+   "csv": "g1/walk3_subject3.csv",
+   "csv_sha256": "2819b75eceef11856e9c3e7aea931eafcd03dddb0d5c1f68353ba0b3dd9fc574",
+   "npz": "data/motions/walk3_subject3.npz",
+   "npz_content_sha256": "eeee3fc9fb671e9c875b4bd5bf90b8097a768fd2fa77a9c97472ffc9935e29b7",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "walk"
+  },
+  "walk3_subject4": {
+   "csv": "g1/walk3_subject4.csv",
+   "csv_sha256": "11a79dd8c534a562b99abdb42a221064b2b2166948d088f7ca9b63ac13f25368",
+   "npz": "data/motions/walk3_subject4.npz",
+   "npz_content_sha256": "4cfc3b899194453cad082eed0fe03e9444807b44a11bf86366d9ab8788d6de0e",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "walk"
+  },
+  "walk3_subject5": {
+   "csv": "g1/walk3_subject5.csv",
+   "csv_sha256": "2f2878a45d6345d78d5f7a1d35ab05cc96cf5d22b1be822bb4b07eab99096b85",
+   "npz": "data/motions/walk3_subject5.npz",
+   "npz_content_sha256": "0aabb0fc6bb531a80e8339d90b18d6f654b313c06355c30e60118b747d27333f",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "walk"
+  },
+  "walk4_subject1": {
+   "csv": "g1/walk4_subject1.csv",
+   "csv_sha256": "03fe681190873e70d2b5635dc35aa228084136fcd61f1a0dcfcd6c25e12cdbaa",
+   "npz": "data/motions/walk4_subject1.npz",
+   "npz_content_sha256": "3bb5fbee32676b1fd81e9ca6b35036ee8835401113717f93863ae031a074f92a",
+   "group": "LOCO",
+   "split": "DEV",
+   "class": "walk"
+  }
+ }
+}

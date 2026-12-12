@@ -1,0 +1,1 @@
+<robot name="free_pyr"><link name="rotor"><visual><geometry><mesh filename="pyr.obj" /></geometry></visual><collision><geometry><mesh filename="pyr.obj" /></geometry></collision><inertial><mass value="0.05" /><inertia ixx="1.418663351e-05" iyy="1.416769744e-05" izz="8.602408288e-06" ixy="0" ixz="0" iyz="0" /></inertial></link></robot>

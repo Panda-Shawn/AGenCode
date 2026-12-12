@@ -1,0 +1,1 @@
+<robot name="free_cyl"><link name="rotor"><visual><geometry><cylinder radius="0.032191" length="0.065684" /></geometry></visual><collision><geometry><cylinder radius="0.032191" length="0.065684" /></geometry></collision><inertial><mass value="0.05" /><inertia ixx="3.092987208e-05" iyy="3.092987208e-05" izz="2.590651202e-05" ixy="0" ixz="0" iyz="0" /></inertial></link></robot>

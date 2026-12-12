@@ -1,0 +1,173 @@
+{
+  "robot": "xhand",
+  "hand_side": "right",
+  "q_dim": 18,
+  "q_joint_order": [
+    "virtual_joint_x",
+    "virtual_joint_y",
+    "virtual_joint_z",
+    "virtual_joint_roll",
+    "virtual_joint_pitch",
+    "virtual_joint_yaw",
+    "right_hand_thumb_bend_joint",
+    "right_hand_thumb_rota_joint1",
+    "right_hand_thumb_rota_joint2",
+    "right_hand_index_bend_joint",
+    "right_hand_index_joint1",
+    "right_hand_index_joint2",
+    "right_hand_mid_joint1",
+    "right_hand_mid_joint2",
+    "right_hand_ring_joint1",
+    "right_hand_ring_joint2",
+    "right_hand_pinky_joint1",
+    "right_hand_pinky_joint2"
+  ],
+  "finger_joint_order": [
+    "right_hand_thumb_bend_joint",
+    "right_hand_thumb_rota_joint1",
+    "right_hand_thumb_rota_joint2",
+    "right_hand_index_bend_joint",
+    "right_hand_index_joint1",
+    "right_hand_index_joint2",
+    "right_hand_mid_joint1",
+    "right_hand_mid_joint2",
+    "right_hand_ring_joint1",
+    "right_hand_ring_joint2",
+    "right_hand_pinky_joint1",
+    "right_hand_pinky_joint2"
+  ],
+  "joint_lower_limits": [
+    -10.0,
+    -10.0,
+    -10.0,
+    -6.283185,
+    -6.283185,
+    -6.283185,
+    0.0,
+    -1.05,
+    -0.175,
+    -0.175,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "joint_upper_limits": [
+    10.0,
+    10.0,
+    10.0,
+    6.283185,
+    6.283185,
+    6.283185,
+    1.83,
+    1.57,
+    1.83,
+    0.175,
+    1.92,
+    1.92,
+    1.92,
+    1.94,
+    1.92,
+    1.92,
+    1.92,
+    1.92
+  ],
+  "q_layout": {
+    "0:3": "virtual base xyz in scene/world frame, meters",
+    "3:6": "virtual base intrinsic XYZ Euler angles, radians",
+    "6:18": "12 finger joint positions, radians"
+  },
+  "q_semantics": "Unmodified checkpoint prediction after IK, before the evaluation controller creates outer/inner targets. Not a measured post-simulation state.",
+  "q_limit_handling": "Preserved exactly, including any soft-IK limit residual; no clipping during export.",
+  "root_link": "right_hand_link",
+  "quaternion_order": "xyzw",
+  "transform_convention": "T_A_B maps homogeneous coordinates in B into A; column-vector convention",
+  "world_frame": "Original dataset scene frame; same frame for target pose, point clouds and grasp_q",
+  "T_virtual_base_hand_root_at_zero": [
+    [
+      -1.0,
+      -1.5099580252808664e-07,
+      0.0,
+      0.0
+    ],
+    [
+      1.5099580252808664e-07,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "rotation_warning": "q[3:6] describes the virtual base; hand root additionally includes the fixed URDF rotation. Use T_world_hand_root for the actual palm pose.",
+  "inference_urdf": "assets/robot/xhand_inference/xhand_right_extended.urdf",
+  "evaluation_urdf": "assets/robot/xhand_evaluation/xhand_right_extended.urdf",
+  "controller_source": "provenance/code/validation/utils/controller.py",
+  "physics_protocol": "target_gravity_phase_tensor_v1",
+  "target_gravity": "Off during initialization/approach/close, latched on from lift/hold or step120; per-physics-step COM force m*g, no runtime rigid-body-property or root-state changes",
+  "gravity_enabled_observation": "False at step0; previous control step effective gravity state, true permanently after activation",
+  "initial_finger_joint_positions": {
+    "right_hand_thumb_bend_joint": 1.83
+  },
+  "hand_collision_filter_policy": "palm_fingers_disabled_v1",
+  "hand_self_collision_exclusions": [
+    [
+      "right_hand_link",
+      "right_hand_index_rota_link1"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_index_rota_link2"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_mid_link1"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_mid_link2"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_pinky_link1"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_pinky_link2"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_ring_link1"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_ring_link2"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_thumb_bend_link"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_thumb_rota_link1"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_thumb_rota_link2"
+    ]
+  ]
+}

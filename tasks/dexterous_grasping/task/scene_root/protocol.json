@@ -1,0 +1,13 @@
+{
+  "experiment_kind": "tro_official_xhand_v1",
+  "physics_protocol": "target_gravity_phase_tensor_v1",
+  "success": "Lift >=0.03m, XY shift <=0.05m, held final 1s under gravity; no hand environment point-cloud collision proxy along path. Physical clutter collisions enabled in addition.",
+  "control_dt": 0.05,
+  "horizon_steps": 200,
+  "teacher_guidance_enabled": false,
+  "dataset": "/task/robot",
+  "source_repo": "/task",
+  "native_asset_cache": "/development/operator_data/native_asset_cache.json",
+  "max_batch_environments": 8489,
+  "development_scenes": 8489
+}

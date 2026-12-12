@@ -1,0 +1,1 @@
+<robot name="free_box"><link name="rotor"><visual><geometry><box size="0.067580 0.053488 0.075663" /></geometry></visual><collision><geometry><box size="0.067580 0.053488 0.075663" /></geometry></collision><inertial><mass value="0.05" /><inertia ixx="3.577439880e-05" iyy="4.288310820e-05" izz="3.095009393e-05" ixy="0" ixz="0" iyz="0" /></inertial></link></robot>

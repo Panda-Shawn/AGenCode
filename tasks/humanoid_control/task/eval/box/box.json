@@ -1,0 +1,73 @@
+{
+ "version": "BOX v1.3: placed uses the box velocity error to the reference; box ori error modulo the box's 180-deg symmetries",
+ "box_or": {
+  "source": "OmniRetarget largebox (OMOMO), primitive = OBB of the convex hull of largebox.obj (see box_or_clips.json)",
+  "extents_m": [
+   0.33505,
+   0.33771,
+   0.36009
+  ],
+  "size_scale": 1.0,
+  "mass_nominal_kg": 2.0,
+  "mass_dr": "pseudo_inertia alpha ~ U(ln(0.5)/2, ln(1.5)/2) -> mass in [1.0, 3.0] kg (log-uniform-like), inertia scaled consistently",
+  "alpha_range": [
+   -0.34657359,
+   0.20273255
+  ],
+  "friction": 0.8,
+  "rgba": [
+   0.76,
+   0.6,
+   0.42,
+   1.0
+  ]
+ },
+ "robot_contacts": {
+  "upper_body_geoms": "^(torso|(left|right)_(shoulder_yaw|elbow_yaw|wrist|hand))_collision$",
+  "upper_body_condim": 3,
+  "upper_body_friction": 0.8,
+  "note": "LOCO task: all non-foot geoms condim 1 (frictionless); BOX tasks: torso + arm chain condim 3, mu 0.8, so the box can be held by squeezing"
+ },
+ "sim": {
+  "nconmax": 64,
+  "njmax": 400
+ },
+ "init": "box written to its reference pose (+ reference velocity) at the episode start frame, lifted so its lowest corner is >= 1 mm above the floor",
+ "metrics": {
+  "box_pos_error": "mean over scored steps of ||p_box - p_ref|| [m] (box centre, world frame)",
+  "box_ori_error": "mean over scored steps of min over the 4 box symmetries {I, Rx180, Ry180, Rz180} of quat_error_magnitude(q_box*s, q_ref) [rad] (v1.3)",
+  "ref_lifted_step": "reference box centre z > reference z at frame 0 + 0.05 m",
+  "hold_ratio": "fraction of ref-lifted steps (before any fall) with box_pos_error < 0.15 m",
+  "lifted": "box centre rose >= 0.5 * (reference max lift) above its initial z at some step before any fall",
+  "dropped": "lifted, and at a later ref-lifted step the box centre is > 0.20 m below the reference",
+  "placed": "at the last step: robot not fallen, box within 0.10 m and 20 deg (symmetric) of the reference pose of that frame, and |v_box - v_ref| < 0.1 m/s (v1.3; v1.2 used |v_box| < 0.1, which a perfect tracker fails on clips whose reference box still moves at the clip end: 18/120 BOX-OR DEV clips)",
+  "task_success": "no fall and lifted and not dropped and placed",
+  "body tracking": "success / MPKPE / R-MPKPE / joint-vel / EE as in the LOCO harness (mjlab metrics)",
+  "ref_ends_at_rest": "reference box speed < 0.05 m/s and z < z0 + 0.03 m at the last scored frame (the reference really puts the box down)",
+  "placed_rate_ref_at_rest": "placed rate over the episodes whose reference ends at rest (= real put-down success)"
+ },
+ "box_s": {
+  "source": "scripted kinematic references (eval/box/boxs, BOX-S v1, 100 clips, DEV 80 / HELD 20)",
+  "extents_m": [
+   0.33,
+   0.29,
+   0.28
+  ],
+  "per_clip_size": true,
+  "size_note": "the box geom size of each env is set at the batch reset to the clip's box_size (box_s_clips.json / npz)",
+  "size_scale": 1.0,
+  "mass_nominal_kg": 2.0,
+  "mass_dr": "same as box_or: pseudo_inertia alpha -> mass in [1.0, 3.0] kg, inertia scaled consistently",
+  "alpha_range": [
+   -0.34657359,
+   0.20273255
+  ],
+  "friction": 0.8,
+  "rgba": [
+   0.76,
+   0.6,
+   0.42,
+   1.0
+  ]
+ }
+}

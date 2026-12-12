@@ -1,0 +1,104 @@
+{
+ "version": "pb_allegro_free_shape_palmdown_v1",
+ "radius": 0.028079999999999997,
+ "height": 0.062413,
+ "axis": [
+  0,
+  0,
+  1
+ ],
+ "target_axis": [
+  0,
+  0,
+  -1
+ ],
+ "initial_yaw": 0.0,
+ "joint_jitter_rad": 0.0,
+ "initialization": {
+  "source_development_cache_index": 37712,
+  "joint_positions": [
+   -0.0237995907664299,
+   1.2059518098831177,
+   0.05638955160975456,
+   0.5183326601982117,
+   1.2308440208435059,
+   1.0592827796936035,
+   0.868918776512146,
+   -0.13149918615818024,
+   0.17049993574619293,
+   1.1405798196792603,
+   0.08085739612579346,
+   0.3832656443119049,
+   0.09623420238494873,
+   1.1196616888046265,
+   0.2375689446926117,
+   0.3362744450569153
+  ],
+  "center": [
+   -0.0012080369688295728,
+   -0.016376327617436473,
+   0.641115101486206
+  ],
+  "object_quaternion_wxyz": [
+   -0.32556815445715664,
+   0.0,
+   0.0,
+   0.9455185755993168
+  ],
+  "joint_targets": [
+   -0.05176612734794617,
+   1.2158856391906738,
+   0.0629047304391861,
+   0.5223687291145325,
+   1.2798255681991577,
+   0.9671629667282104,
+   0.8231540322303772,
+   -0.13167202472686768,
+   0.1534520834684372,
+   1.1232141256332397,
+   0.12049132585525513,
+   0.43416231870651245,
+   0.12054304033517838,
+   1.1352335214614868,
+   0.24423666298389435,
+   0.33842340111732483
+  ]
+ },
+ "operator_only_source": "prim line (lines/prim/tools/mk_prim.py): hand pose of the bundle palm-down recenter fixture lowered 16 mm (colleague shape fixtures); generated primitive; start joints by IK to the new surface.",
+ "random_force_scale": 0.0,
+ "random_com": false,
+ "translation_mode": "free_body",
+ "drop_height": 0.6,
+ "carrier_mass_kg": 1e-06,
+ "slide_limits_m": [
+  -0.5,
+  0.5
+ ],
+ "constraint": "None: free XYZ translation and XYZ rotation; no joints, motors or guide",
+ "carrier_count": 0,
+ "carrier_total_mass_kg": 0.0,
+ "hand_base_pose": {
+  "position": [
+   0.0,
+   -0.03275265523487293,
+   0.7585152098656727
+  ],
+  "quaternion_wxyz": [
+   0.49999999999999994,
+   -0.5,
+   0.5,
+   0.49999999999999994
+  ]
+ },
+ "reset_orientation": "palm_down_world_z_hand_recenter_v1",
+ "geometry_note": "Long axis vertical, object top at the pdr cylinder top; recenter fingertip azimuths and heights moved horizontally to the offset surface (band rule for tips outside the usable side band).",
+ "pb_hand_dz_m": -0.016,
+ "prim": {
+  "type": "box",
+  "x": 0.060595,
+  "y": 0.056157,
+  "z": 0.062413,
+  "cube": false,
+  "name": "p2_box_tr_59"
+ }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+out/
+.venv/
+.torch_ext/
+tasks/humanoid_control/task/data/motions/
+tasks/humanoid_control/task/data/lafan1_g1_csv/
+tasks/humanoid_control/task/data/box_or/
+develop/api.json
+runs/

@@ -1,0 +1,337 @@
+{
+ "split_seed": 20261204,
+ "split_rule": "per class: HELD = max(1, round(0.2*n)) drawn by numpy default_rng(split_seed) from sorted names, classes in order walk,run,sprint,dance,jumps,fight,getup",
+ "source": "Unitree LAFAN1 G1 retarget (HF lvhaidong/LAFAN1_Retargeting_Dataset, 30 fps CSV) -> mjlab csv_to_npz MotionLoader 50 fps (ctrl/convert_lafan.py)",
+ "licence": "LAFAN1 (Ubisoft La Forge) CC BY-NC-ND 4.0 - research use only",
+ "groups": {
+  "MAIN": [
+   "LOCO",
+   "BOX"
+  ],
+  "EXT": [
+   "EXT"
+  ]
+ },
+ "clips": {
+  "walk1_subject1": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 13066,
+   "fps": 50.0,
+   "file": "data/motions/walk1_subject1.npz"
+  },
+  "walk1_subject2": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 13066,
+   "fps": 50.0,
+   "file": "data/motions/walk1_subject2.npz"
+  },
+  "walk1_subject5": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 13066,
+   "fps": 50.0,
+   "file": "data/motions/walk1_subject5.npz"
+  },
+  "walk2_subject1": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "HELD",
+   "frames": 11909,
+   "fps": 50.0,
+   "file": "data/motions/walk2_subject1.npz"
+  },
+  "walk2_subject3": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "HELD",
+   "frames": 11909,
+   "fps": 50.0,
+   "file": "data/motions/walk2_subject3.npz"
+  },
+  "walk2_subject4": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 11909,
+   "fps": 50.0,
+   "file": "data/motions/walk2_subject4.npz"
+  },
+  "walk3_subject1": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 12331,
+   "fps": 50.0,
+   "file": "data/motions/walk3_subject1.npz"
+  },
+  "walk3_subject2": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 12331,
+   "fps": 50.0,
+   "file": "data/motions/walk3_subject2.npz"
+  },
+  "walk3_subject3": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 12331,
+   "fps": 50.0,
+   "file": "data/motions/walk3_subject3.npz"
+  },
+  "walk3_subject4": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 12331,
+   "fps": 50.0,
+   "file": "data/motions/walk3_subject4.npz"
+  },
+  "walk3_subject5": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 12331,
+   "fps": 50.0,
+   "file": "data/motions/walk3_subject5.npz"
+  },
+  "walk4_subject1": {
+   "class": "walk",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 8196,
+   "fps": 50.0,
+   "file": "data/motions/walk4_subject1.npz"
+  },
+  "run1_subject2": {
+   "class": "run",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 11891,
+   "fps": 50.0,
+   "file": "data/motions/run1_subject2.npz"
+  },
+  "run1_subject5": {
+   "class": "run",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 11891,
+   "fps": 50.0,
+   "file": "data/motions/run1_subject5.npz"
+  },
+  "run2_subject1": {
+   "class": "run",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 12241,
+   "fps": 50.0,
+   "file": "data/motions/run2_subject1.npz"
+  },
+  "run2_subject4": {
+   "class": "run",
+   "group": "LOCO",
+   "split": "HELD",
+   "frames": 12241,
+   "fps": 50.0,
+   "file": "data/motions/run2_subject4.npz"
+  },
+  "sprint1_subject2": {
+   "class": "sprint",
+   "group": "LOCO",
+   "split": "DEV",
+   "frames": 13656,
+   "fps": 50.0,
+   "file": "data/motions/sprint1_subject2.npz"
+  },
+  "sprint1_subject4": {
+   "class": "sprint",
+   "group": "LOCO",
+   "split": "HELD",
+   "frames": 13656,
+   "fps": 50.0,
+   "file": "data/motions/sprint1_subject4.npz"
+  },
+  "dance1_subject1": {
+   "class": "dance",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 6574,
+   "fps": 50.0,
+   "file": "data/motions/dance1_subject1.npz"
+  },
+  "dance1_subject2": {
+   "class": "dance",
+   "group": "EXT",
+   "split": "HELD",
+   "frames": 6574,
+   "fps": 50.0,
+   "file": "data/motions/dance1_subject2.npz"
+  },
+  "dance1_subject3": {
+   "class": "dance",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 6574,
+   "fps": 50.0,
+   "file": "data/motions/dance1_subject3.npz"
+  },
+  "dance2_subject1": {
+   "class": "dance",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 11284,
+   "fps": 50.0,
+   "file": "data/motions/dance2_subject1.npz"
+  },
+  "dance2_subject2": {
+   "class": "dance",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 11284,
+   "fps": 50.0,
+   "file": "data/motions/dance2_subject2.npz"
+  },
+  "dance2_subject3": {
+   "class": "dance",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 11284,
+   "fps": 50.0,
+   "file": "data/motions/dance2_subject3.npz"
+  },
+  "dance2_subject4": {
+   "class": "dance",
+   "group": "EXT",
+   "split": "HELD",
+   "frames": 11284,
+   "fps": 50.0,
+   "file": "data/motions/dance2_subject4.npz"
+  },
+  "dance2_subject5": {
+   "class": "dance",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 11284,
+   "fps": 50.0,
+   "file": "data/motions/dance2_subject5.npz"
+  },
+  "jumps1_subject1": {
+   "class": "jumps",
+   "group": "EXT",
+   "split": "HELD",
+   "frames": 12222,
+   "fps": 50.0,
+   "file": "data/motions/jumps1_subject1.npz"
+  },
+  "jumps1_subject2": {
+   "class": "jumps",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 12222,
+   "fps": 50.0,
+   "file": "data/motions/jumps1_subject2.npz"
+  },
+  "jumps1_subject5": {
+   "class": "jumps",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 12222,
+   "fps": 50.0,
+   "file": "data/motions/jumps1_subject5.npz"
+  },
+  "fight1_subject2": {
+   "class": "fight",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 12244,
+   "fps": 50.0,
+   "file": "data/motions/fight1_subject2.npz"
+  },
+  "fight1_subject3": {
+   "class": "fight",
+   "group": "EXT",
+   "split": "HELD",
+   "frames": 12244,
+   "fps": 50.0,
+   "file": "data/motions/fight1_subject3.npz"
+  },
+  "fight1_subject5": {
+   "class": "fight",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 12244,
+   "fps": 50.0,
+   "file": "data/motions/fight1_subject5.npz"
+  },
+  "fightAndSports1_subject1": {
+   "class": "fight",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 12257,
+   "fps": 50.0,
+   "file": "data/motions/fightAndSports1_subject1.npz"
+  },
+  "fightAndSports1_subject4": {
+   "class": "fight",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 12257,
+   "fps": 50.0,
+   "file": "data/motions/fightAndSports1_subject4.npz"
+  },
+  "fallAndGetUp1_subject1": {
+   "class": "getup",
+   "group": "EXT",
+   "split": "HELD",
+   "frames": 8411,
+   "fps": 50.0,
+   "file": "data/motions/fallAndGetUp1_subject1.npz"
+  },
+  "fallAndGetUp1_subject4": {
+   "class": "getup",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 8411,
+   "fps": 50.0,
+   "file": "data/motions/fallAndGetUp1_subject4.npz"
+  },
+  "fallAndGetUp1_subject5": {
+   "class": "getup",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 8411,
+   "fps": 50.0,
+   "file": "data/motions/fallAndGetUp1_subject5.npz"
+  },
+  "fallAndGetUp2_subject2": {
+   "class": "getup",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 8196,
+   "fps": 50.0,
+   "file": "data/motions/fallAndGetUp2_subject2.npz"
+  },
+  "fallAndGetUp2_subject3": {
+   "class": "getup",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 8196,
+   "fps": 50.0,
+   "file": "data/motions/fallAndGetUp2_subject3.npz"
+  },
+  "fallAndGetUp3_subject1": {
+   "class": "getup",
+   "group": "EXT",
+   "split": "DEV",
+   "frames": 5109,
+   "fps": 50.0,
+   "file": "data/motions/fallAndGetUp3_subject1.npz"
+  }
+ }
+}

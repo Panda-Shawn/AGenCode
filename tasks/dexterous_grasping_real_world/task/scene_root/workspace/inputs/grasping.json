@@ -1,0 +1,255 @@
+{
+  "robot": "xarm7_xhand",
+  "q_joint_order": [
+    "joint1",
+    "joint2",
+    "joint3",
+    "joint4",
+    "joint5",
+    "joint6",
+    "joint7",
+    "right_hand_thumb_bend_joint",
+    "right_hand_thumb_rota_joint1",
+    "right_hand_thumb_rota_joint2",
+    "right_hand_index_bend_joint",
+    "right_hand_index_joint1",
+    "right_hand_index_joint2",
+    "right_hand_mid_joint1",
+    "right_hand_mid_joint2",
+    "right_hand_ring_joint1",
+    "right_hand_ring_joint2",
+    "right_hand_pinky_joint1",
+    "right_hand_pinky_joint2"
+  ],
+  "joint_lower_limits": [
+    -6.28318530718,
+    -2.059,
+    -6.28318530718,
+    -0.19198,
+    -6.28318530718,
+    -1.69297,
+    -6.28318530718,
+    0.0,
+    -1.05,
+    -0.175,
+    -0.175,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "joint_upper_limits": [
+    6.28318530718,
+    2.0944,
+    6.28318530718,
+    3.927,
+    6.28318530718,
+    3.14159265359,
+    6.28318530718,
+    1.83,
+    1.57,
+    1.83,
+    0.175,
+    1.92,
+    1.92,
+    1.92,
+    1.94,
+    1.92,
+    1.92,
+    1.92,
+    1.92
+  ],
+  "hand_self_collision_exclusions": [
+    [
+      "right_hand_link",
+      "right_hand_index_rota_link1"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_index_rota_link2"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_mid_link1"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_mid_link2"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_pinky_link1"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_pinky_link2"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_ring_link1"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_ring_link2"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_thumb_bend_link"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_thumb_rota_link1"
+    ],
+    [
+      "right_hand_link",
+      "right_hand_thumb_rota_link2"
+    ]
+  ],
+  "evaluation_urdf": "xarm7_original_xhand.urdf",
+  "control_dt": 0.05,
+  "phase_names": [
+    "approach",
+    "close",
+    "lift",
+    "hold"
+  ],
+  "action_delta_limits": [
+    0.157,
+    0.157,
+    0.157,
+    0.157,
+    0.157,
+    0.157,
+    0.157,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15
+  ],
+  "initial_q": [
+    0.4956630205316214,
+    -0.12184114346701995,
+    -0.6459310519599596,
+    1.4626347645240452,
+    -0.07252884227766855,
+    1.5610148201362222,
+    -1.6846016827207075,
+    1.83,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "base_transform": [
+    [
+      0.9995098700221168,
+      -0.031305266783259775,
+      0.0,
+      -0.43544639082613784
+    ],
+    [
+      0.031305266783259775,
+      0.9995098700221168,
+      0.0,
+      0.030242000000000158
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -0.06949999999999995
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "palm_link": "right_hand_link",
+  "arm_dof": 7,
+  "self_collisions": true,
+  "arm_stiffness": 600.0,
+  "arm_damping": 42.0,
+  "arm_effort": 150.0,
+  "gravity_compensation": false,
+  "coordinate_frame": "table-centered world; table surface z=0",
+  "observation_contract": "19 actual joint positions and velocities;19 joint position targets; no virtual wrist",
+  "initial_palm_transform": [
+    [
+      -1.0,
+      -1.2246467991473532e-16,
+      0.0,
+      0.0
+    ],
+    [
+      2.465190328815662e-32,
+      -2.220446049250313e-16,
+      -1.0,
+      0.0
+    ],
+    [
+      1.2246467991473532e-16,
+      -1.0,
+      2.220446049250313e-16,
+      0.4
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "finger_joint_order": [
+    "right_hand_thumb_bend_joint",
+    "right_hand_thumb_rota_joint1",
+    "right_hand_thumb_rota_joint2",
+    "right_hand_index_bend_joint",
+    "right_hand_index_joint1",
+    "right_hand_index_joint2",
+    "right_hand_mid_joint1",
+    "right_hand_mid_joint2",
+    "right_hand_ring_joint1",
+    "right_hand_ring_joint2",
+    "right_hand_pinky_joint1",
+    "right_hand_pinky_joint2"
+  ],
+  "initial_finger_joint_positions": {
+    "right_hand_thumb_bend_joint": 1.83
+  },
+  "hand_surface_links": [
+    "right_hand_link",
+    "right_hand_thumb_bend_link",
+    "right_hand_thumb_rota_link1",
+    "right_hand_thumb_rota_link2",
+    "right_hand_thumb_rota_tip",
+    "right_hand_index_rota_link1",
+    "right_hand_index_rota_link2",
+    "right_hand_mid_link1",
+    "right_hand_mid_link2",
+    "right_hand_ring_link1",
+    "right_hand_ring_link2",
+    "right_hand_pinky_link1",
+    "right_hand_pinky_link2"
+  ]
+}

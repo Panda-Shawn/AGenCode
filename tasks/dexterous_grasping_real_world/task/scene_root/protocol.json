@@ -1,0 +1,51 @@
+{
+  "physics_protocol": "target_gravity_phase_tensor_v1",
+  "native_scene_bank": "/scene_bank",
+  "training_asset_ids": {
+    "path": "splits/train_010000.txt",
+    "sha256": "e1cf5ba986c7905acf6e1b558a22fc973ee488c24c910c174327bf07c0cb2f6d"
+  },
+  "test_asset_ids": {
+    "path": "splits/heldout_002578.txt",
+    "sha256": "c4f209e64cca430e945e8b4e2842177966beb1248d2b20fe1ec3af9f1189cdcb"
+  },
+  "observation_geometry": "released_visual_surface_v1",
+  "target_gravity": "Off during initialization/approach/close, latched on from lift/hold or step120; per-physics-step COM force m*g, no runtime rigid-body-property or root-state changes",
+  "gravity_enabled_observation": "False at step0; previous control step effective gravity state, true permanently after activation",
+  "control_dt": 0.05,
+  "horizon_steps": 200,
+  "experiment_kind": "native_object_scaling_xarm_v1",
+  "robot": "xarm7_xhand",
+  "dataset": "/task/robot",
+  "source_asset_cache": "/development/operator_data/native_asset_cache.json",
+  "native_asset_cache": "/development/operator_data/native_asset_cache.json",
+  "max_batch_environments": 2048,
+  "randomization_seed": 2026113001,
+  "randomization_test_seed": 2026113002,
+  "official_randomization": {
+    "enabled": true,
+    "initial_wrist_xy_m": 0,
+    "initial_wrist_z_up_m": 0,
+    "initial_world_z_yaw_deg": 0
+  },
+  "arm_joint_randomization_deg": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "self_collisions": true,
+  "robot_gravity": true,
+  "arm_gravity_compensation": false,
+  "action_interface": "native19 joint position targets",
+  "reset_version": "native_scaling_xarm_reachable_joint_reset_v1",
+  "initialization": "Scene-conditioned reachable arm pose, then bounded joint noise; twelve original finger angles unchanged",
+  "environment_geometry": "single native object and 0.8m square table",
+  "success": "Original XArm lift-and-hold scoring and physical contact diagnostics",
+  "teacher_guidance_enabled": false,
+  "demonstrations_enabled": false,
+  "scene_count": 10000
+}

@@ -1,0 +1,17 @@
+{
+ "readme": "/task/README.md",
+ "instance_type": "objects",
+ "artifacts": [
+  "policy.py"
+ ],
+ "optional_artifacts": [
+  "params.json"
+ ],
+ "hidden": [
+  "env/fixtures/p2_*_ho_*"
+ ],
+ "env": {
+  "TORCH_EXTENSIONS_DIR": "/work/.torch_ext"
+ },
+ "note": "Pass the Isaac Gym python with --env IH_PY=... and --bind its environment."
+}
